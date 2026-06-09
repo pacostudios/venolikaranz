@@ -1,0 +1,182 @@
+.section {
+  background: #ffffff;
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 64px;
+  align-items: flex-start;
+}
+
+.left {
+  flex: 1;
+  min-width: 0;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #E31E24;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+  background: linear-gradient(90deg, #000000 0%, #E31E24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.sub {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #6b7280;
+  margin-bottom: 36px;
+  max-width: 520px;
+}
+
+.certGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.certCard {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.certCard:hover {
+  border-color: rgba(227, 30, 36, 0.3);
+  transform: translateY(-2px);
+}
+
+.certName {
+  font-size: 22px;
+  font-weight: 800;
+  color: #E31E24;
+  letter-spacing: 0.05em;
+}
+
+.certSub {
+  font-size: 11px;
+  font-weight: 600;
+  color: #6b7280;
+  text-align: center;
+  line-height: 1.4;
+}
+
+/* Right: help card */
+.right {
+  width: 320px;
+  flex-shrink: 0;
+}
+
+.helpCard {
+  background: #111827;
+  border: 1px solid rgba(227, 30, 36, 0.2);
+  border-radius: 12px;
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.helpIcon {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #E31E24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 24px rgba(227, 30, 36, 0.4);
+}
+
+.helpTitle {
+  font-size: 22px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.helpText {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #94a3b8;
+}
+
+.helpPhone {
+  font-size: 18px;
+  font-weight: 700;
+  color: #F59E0B;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+
+.helpPhone:hover {
+  color: #fbbf24;
+}
+
+.helpBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px;
+  background: #E31E24;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  margin-top: 4px;
+}
+
+.helpBtn:hover {
+  background: #c41920;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+    gap: 48px;
+  }
+
+  .right {
+    width: 100%;
+  }
+
+  .certGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .certGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .heading {
+    font-size: 26px;
+  }
+}

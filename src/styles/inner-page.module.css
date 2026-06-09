@@ -1,0 +1,28 @@
+/* Shared styles for all inner-page routes */
+
+.hero { position: relative; min-height: 420px; display: flex; align-items: center; overflow: hidden; }
+.heroBg { object-fit: cover; object-position: center; z-index: 0; }
+.heroOverlay { position: absolute; inset: 0; background: linear-gradient(100deg, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.5) 100%); z-index: 1; }
+.heroContent { position: relative; z-index: 2; max-width: 1280px; width: 100%; margin: 0 auto; padding: 80px 24px; }
+.label { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #E31E24; text-transform: uppercase; margin-bottom: 14px; }
+.heroHeading { font-size: clamp(30px, 4vw, 50px); font-weight: 800; color: #fff; line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 18px; max-width: 600px; }
+.heroSub { font-size: 16px; color: #94a3b8; line-height: 1.7; max-width: 500px; margin-bottom: 32px; }
+.heroCtas { display: flex; gap: 14px; flex-wrap: wrap; }
+
+.section { background: #ffffff; padding: 72px 0 80px; }
+.darkSection { background: #111827; padding: 72px 0 80px; }
+.container { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+.sectionLabel { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #E31E24; text-transform: uppercase; margin-bottom: 10px; }
+.sectionHeading { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 40px; background: linear-gradient(90deg, #000 0%, #E31E24 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.sectionLabelLight { font-size: 12px; font-weight: 700; letter-spacing: 0.2em; color: #E31E24; text-transform: uppercase; margin-bottom: 10px; }
+.sectionHeadingLight { font-size: 32px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 20px; line-height: 1.2; background: linear-gradient(90deg, #fff 0%, #E31E24 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+
+.btnRed { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 13px 28px; background: #E31E24; color: #fff; font-size: 14px; font-weight: 700; border-radius: 6px; text-decoration: none; border: none; cursor: pointer; transition: background 0.2s, transform 0.15s; }
+.btnRed:hover { background: #c41920; transform: translateY(-2px); }
+.btnOutline { display: inline-flex; align-items: center; justify-content: center; padding: 13px 28px; background: transparent; color: #fff; font-size: 14px; font-weight: 600; border-radius: 6px; border: 1.5px solid rgba(255,255,255,0.3); text-decoration: none; cursor: pointer; transition: border-color 0.2s, background 0.2s; }
+.btnOutline:hover { border-color: #fff; background: rgba(255,255,255,0.07); }
+
+@media (max-width: 600px) {
+  .heroHeading { font-size: 28px; }
+  .sectionHeading, .sectionHeadingLight { font-size: 26px; }
+}

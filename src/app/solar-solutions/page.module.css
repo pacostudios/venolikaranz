@@ -1,0 +1,23 @@
+.offerGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.offerCard { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 28px 22px; display: flex; flex-direction: column; gap: 10px; transition: border-color 0.2s, transform 0.2s; }
+.offerCard:hover { border-color: rgba(227,30,36,0.3); transform: translateY(-3px); }
+.offerKw { display: inline-block; align-self: flex-start; font-size: 12px; font-weight: 700; border: 1.5px solid; border-radius: 999px; padding: 3px 12px; letter-spacing: 0.05em; }
+.offerTitle { font-size: 17px; font-weight: 700; color: #111827; }
+.offerDesc { font-size: 13px; line-height: 1.65; color: #6b7280; }
+
+.stepsRow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.stepCard { background: #1a2236; border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 28px 22px; display: flex; flex-direction: column; gap: 10px; }
+.stepNum { font-size: 28px; font-weight: 800; color: #E31E24; line-height: 1; }
+.stepTitle { font-size: 16px; font-weight: 700; color: #fff; }
+.stepDesc { font-size: 13px; line-height: 1.65; color: #94a3b8; }
+
+.benefitsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.benefitCard { background: #f9fafb; border: 1px solid #e5e7eb; border-radius: 10px; padding: 24px 20px; display: flex; flex-direction: column; gap: 8px; transition: border-color 0.2s, transform 0.2s; }
+.benefitCard:hover { border-color: rgba(227,30,36,0.25); transform: translateY(-2px); }
+.benefitDot { width: 10px; height: 10px; border-radius: 50%; background: #E31E24; }
+.benefitTitle { font-size: 16px; font-weight: 700; color: #111827; }
+.benefitDesc { font-size: 13px; line-height: 1.65; color: #6b7280; }
+
+@media (max-width: 1024px) { .offerGrid { grid-template-columns: repeat(2, 1fr); } .stepsRow { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 768px) { .benefitsGrid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .offerGrid, .stepsRow, .benefitsGrid { grid-template-columns: 1fr; } }

@@ -1,0 +1,111 @@
+.section {
+  background: #111827;
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  color: #E31E24;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.heading {
+  font-size: 32px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(90deg, #ffffff 0%, #E31E24 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Timeline */
+.track {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.item {
+  display: flex;
+  gap: 24px;
+}
+
+.stepCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.stepDot {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #E31E24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 0 20px rgba(227, 30, 36, 0.4);
+}
+
+.stepNum {
+  font-size: 13px;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.05em;
+}
+
+.stepLine {
+  width: 2px;
+  flex: 1;
+  min-height: 32px;
+  background: linear-gradient(180deg, #E31E24 0%, rgba(227, 30, 36, 0.15) 100%);
+  margin: 4px 0;
+}
+
+.content {
+  padding-bottom: 40px;
+  padding-top: 10px;
+}
+
+.item {
+  display: flex;
+  gap: 24px;
+}
+
+.itemTitle {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 8px;
+}
+
+.itemText {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+  .heading {
+    font-size: 26px;
+  }
+}
